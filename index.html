@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سحر الجزائر - بوابة السياحة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #006633;
+            --secondary-color: #d21034;
+            --text-dark: #333;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Cairo', sans-serif; }
+        body { background-color: #f4f4f4; color: var(--text-dark); line-height: 1.6; }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1528659556814-c36316279f06?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover; background-position: center;
+            height: 50vh; display: flex; flex-direction: column;
+            justify-content: center; align-items: center; text-align: center; color: white;
+        }
+
+        .container { max-width: 1200px; margin: -50px auto 50px; padding: 20px; background: white; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); position: relative; }
+
+        .section-title { text-align: center; margin: 40px 0; color: var(--primary-color); font-size: 2rem; border-bottom: 3px solid var(--secondary-color); display: inline-block; width: 100%; padding-bottom: 10px; }
+
+        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+
+        .gallery-item { position: relative; overflow: hidden; border-radius: 10px; height: 250px; background: #ddd; }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: 0.5s; }
+        .gallery-item:hover img { transform: scale(1.1); }
+
+        .overlay { position: absolute; bottom: 0; background: rgba(0, 102, 51, 0.85); color: white; width: 100%; padding: 10px; text-align: center; }
+
+        .video-section { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 30px; }
+        .video-card { background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        .video-card h3 { padding: 15px; font-size: 1.1rem; text-align: center; background: #f9f9f9; }
+        
+        /* لإصلاح تناسب الفيديو */
+        .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; }
+        .video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; }
+
+        footer { background: var(--primary-color); color: white; text-align: center; padding: 20px; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>سياحة الجزائر</h1>
+        <p>استكشف أجمل المعالم السياحية في قلب المغرب العربي</p>
+    </header>
+
+    <div class="container">
+        <h2 class="section-title">معرض الصور</h2>
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="algeria3-1736601865.jpg" alt="وهران" onerror="this.src='https://via.placeholder.com/400x300?text=Algeria+Image'">
+                <div class="overlay">سانتا كروز - وهران</div>
+            </div>
+            <div class="gallery-item">
+                <img src="algeria5-1736601928.jpg" alt="الجزائر" onerror="this.src='https://via.placeholder.com/400x300?text=Algiers'">
+                <div class="overlay">واجهة البحر - العاصمة</div>
+            </div>
+            <div class="gallery-item">
+                <img src="algeria2-1736601852.jpg" alt="تاغيت" onerror="this.src='https://via.placeholder.com/400x300?text=Sahara'">
+                <div class="overlay">الكثبان الرملية - تاغيت</div>
+            </div>
+            <div class="gallery-item">
+                <img src="timassine_119419792.jpg" alt="تيماسين" onerror="this.src='https://via.placeholder.com/400x300?text=Timassine'">
+                <div class="overlay">واحة تيماسين</div>
+            </div>
+            <div class="gallery-item">
+                <img src="340765074_760806325483958_273009242906587038_n-300x200.jpg" alt="طبيعة" onerror="this.src='https://via.placeholder.com/400x300?text=Nature'">
+                <div class="overlay">جمال الطبيعة الصحراوية</div>
+            </div>
+            <div class="gallery-item">
+                <img src="e098d9e9-2c96-430b-8acf-decb12912897_lg.jpg" alt="الجنوب" onerror="this.src='https://via.placeholder.com/400x300?text=South+Algeria'">
+                <div class="overlay">الجنوب الجزائري الكبير</div>
+            </div>
+        </div>
+
+        <h2 class="section-title">فيديوهات سياحية</h2>
+        <div class="video-section">
+            <div class="video-card">
+                <h3>رحلة عبر الجزائر (ترويجي)</h3>
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/S_8-RscLp3U" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+            <div class="video-card">
+                <h3>جمال الصحراء الجزائرية</h3>
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/pC8_v_oJ6j0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2026 - تحيا الجزائر</p>
+    </footer>
+
+</body>
+</html>
